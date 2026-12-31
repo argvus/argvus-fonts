@@ -53,3 +53,4 @@ srcinfo
 mapfile
 orbitbits
 ORBITBITS
+checkdepends
